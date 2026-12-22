@@ -10,10 +10,7 @@
   :in-order-to ((test-op (load-op "convex-hull-2d/tests")))
   :perform (test-op (op system)
                     (declare (ignore op system))
-                    (funcall
-                     (symbol-function
-                      (intern (symbol-name '#:run-tests)
-                              (find-package :convex-hull-2d/tests)))))
+                    (uiop:call-function "convex-hull-2d/tests:run-tests"))
   :depends-on (:serapeum))
 
 (defsystem :convex-hull-2d/tests
