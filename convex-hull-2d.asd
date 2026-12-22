@@ -24,4 +24,7 @@
   :pathname "tests"
   :components ((:file "package")
                (:file "tests" :depends-on ("package")))
-  :depends-on (:convex-hull-2d :fiveam))
+  :depends-on (:convex-hull-2d
+               :fiveam
+               :picolens
+               :approx))
